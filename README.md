@@ -50,6 +50,3 @@ Using **Transfer Learning** with **MobileNetV2**, the model achieves high accura
 * Strong **generalization** on unseen test images.
 
 ---
-
-
-ه
